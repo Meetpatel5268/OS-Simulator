@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:id="@+id/Team"
+    android:background="@drawable/bg">
+
+    <LinearLayout
+        android:id="@+id/TeamMembersContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="15dp"
+        android:layout_marginTop="-295dp"
+        android:layout_marginBottom="30dp"
+        android:background="@color/white"
+        android:orientation="vertical"
+        android:padding="15dp"
+        android:visibility="visible"
+        tools:layout_editor_absoluteX="15dp">
+        <!-- Teammate 1 -->
+        <TextView
+            android:id="@+id/AppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Team Members"
+            android:textColor="#000000"
+            android:textColorLink="#000000"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/layout_teammate1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_teammate1"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/man"
+                tools:srcCompat="@drawable/man" />
+
+            <TextView
+                android:id="@+id/text_teammate_name1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Krish Patel"
+                android:textColor="@android:color/black"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Teammate 2 -->
+        <LinearLayout
+            android:id="@+id/layout_teammate2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/layout_teammate1"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_teammate2"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/man"
+                tools:srcCompat="@drawable/man" />
+
+            <TextView
+                android:id="@+id/text_teammate_name2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Neet Patel"
+                android:textColor="@android:color/black"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Teammate 3 -->
+        <LinearLayout
+            android:id="@+id/layout_teammate3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/layout_teammate2"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_teammate3"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/man"
+                tools:srcCompat="@drawable/man" />
+
+            <TextView
+                android:id="@+id/text_teammate_name3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Meet Patel"
+                android:layout_marginTop="10dp"
+                android:textColor="@android:color/black"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Teammate 4 -->
+        <LinearLayout
+            android:id="@+id/layout_teammate4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/layout_teammate3"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_teammate4"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/man"
+                tools:srcCompat="@drawable/man" />
+
+            <TextView
+                android:id="@+id/text_teammate_name4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dhruv Mardiya"
+                android:layout_marginTop="10dp"
+                android:textColor="@android:color/black"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Teammate 5 -->
+        <LinearLayout
+            android:id="@+id/layout_teammate5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/layout_teammate4"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_teammate5"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/man"
+                tools:srcCompat="@drawable/man" />
+
+            <TextView
+                android:id="@+id/text_teammate_name5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neel Gangatra"
+                android:layout_marginTop="10dp"
+                android:textColor="@android:color/black"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Teammate 6 -->
+        <LinearLayout
+            android:id="@+id/layout_teammate6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/layout_teammate4"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_teammate6"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/man"
+                tools:srcCompat="@drawable/man" />
+
+            <TextView
+                android:id="@+id/text_teammate_name6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lakshy Maheta"
+                android:layout_marginTop="10dp"
+                android:textColor="@android:color/black"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</RelativeLayout>

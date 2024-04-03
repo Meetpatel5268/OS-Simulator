@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">C-LookDiskAlgorithm</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_team_members">Team</string>
+</resources>
