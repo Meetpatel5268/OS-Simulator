@@ -1,0 +1,6 @@
+<!-- res/drawable/cell_shape.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="8dp" /> <!-- Adjust the radius as needed -->
+    <solid android:color="#E0E0E0" /> <!-- Background color -->
+</shape>

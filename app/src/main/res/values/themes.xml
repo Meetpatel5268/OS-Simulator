@@ -1,9 +1,13 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.CLookDiskAlgorithm" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Base.Theme.NavigationBar" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
         <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">#3F51B5</item>
     </style>
 
-    <style name="Theme.CLookDiskAlgorithm" parent="Base.Theme.CLookDiskAlgorithm" />
+    <style name="Theme.NavigationBar" parent="Base.Theme.NavigationBar" />
+    <style name="Theme.NavigationBar.MythemeNoactionbar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
 </resources>

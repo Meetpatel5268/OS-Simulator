@@ -1,21 +1,212 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".DiningPhilosopher">
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="16dp"
+    tools:context="DiningPhilosopher">
 
-    <TextView
-        android:id="@+id/textView"
-        android:layout_width="wrap_content"
+
+    <LinearLayout
+        android:id="@+id/LinearLayout02"
         android:layout_height="wrap_content"
-        android:text="Thanks for visit our Page we are here Soon"
-        android:textSize="24sp"
-        android:textStyle="bold|italic"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:layout_editor_absoluteX="0dp" />
+        android:layout_width="match_parent"
+        android:layout_alignParentTop="true">
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Start"
+            android:layout_margin="16dp"
+            >
+        </Button>
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Stop"
+            android:layout_margin="16dp"
+            >
+        </Button>
+    </LinearLayout>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+<!--    <Button-->
+<!--        android:id="@+id/btnStart"-->
+<!--        android:layout_width="155dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_alignParentStart="true"-->
+<!--        android:layout_alignParentEnd="true"-->
+<!--        android:layout_marginStart="120dp"-->
+<!--        android:layout_marginEnd="120dp"-->
+<!--        android:text="Start Simulator" />-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/LinearLayout02"
+        android:id="@+id/philosphercontainer"
+        android:orientation="vertical">
+
+        <!-- Philosopher 1 -->
+        <LinearLayout
+            android:id="@+id/philosopher1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/tvPhilosopher1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Philosopher 1"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <ImageView
+                android:id="@+id/ivPhilosopher1"
+                android:layout_width="268dp"
+                android:layout_height="54dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/man" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/philosopher2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/tvPhilosopher2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Philosopher 2"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <ImageView
+                android:id="@+id/ivPhilosopher2"
+                android:layout_width="268dp"
+                android:layout_height="54dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/man" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/philosopher3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/tvPhilosopher3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Philosopher 3"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <ImageView
+                android:id="@+id/ivPhilosopher3"
+                android:layout_width="268dp"
+                android:layout_height="54dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/man" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/philosopher4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/tvPhilosopher4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Philosopher 4"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <ImageView
+                android:id="@+id/ivPhilosopher4"
+                android:layout_width="268dp"
+                android:layout_height="54dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/man" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/philosopher5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/tvPhilosopher5"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Philosopher 5"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <ImageView
+                android:id="@+id/ivPhilosopher5"
+                android:layout_width="268dp"
+                android:layout_height="54dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/man" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+<!--    <Button-->
+<!--        android:id="@+id/btnStop"-->
+<!--        android:layout_width="155dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_below="@id/philosphercontainer"-->
+<!--        android:layout_alignParentStart="true"-->
+<!--        android:layout_alignParentTop="true"-->
+<!--        android:layout_alignParentEnd="true"-->
+<!--        android:layout_marginStart="120dp"-->
+<!--        android:layout_marginTop="447dp"-->
+<!--        android:layout_marginEnd="120dp"-->
+<!--        android:text="Stop Simulation" />-->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/philosphercontainer">
+
+        <LinearLayout
+            android:id="@+id/logContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Log data will be dynamically added here -->
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

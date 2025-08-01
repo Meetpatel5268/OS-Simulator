@@ -3,7 +3,6 @@ package com.nitptl.c_lookdiskalgorithm
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
-import android.widget.FrameLayout
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -18,7 +17,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var FIFOButton: Button
     private lateinit var DPbutton: Button
     private lateinit var bottomNavigationView: BottomNavigationView
-    private lateinit var frameLayout: FrameLayout
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -35,7 +34,6 @@ class MainActivity : AppCompatActivity() {
         FIFOButton = findViewById(R.id.FIFOButton)
         DPbutton = findViewById(R.id.DPButton)
         bottomNavigationView = findViewById(R.id.nav_view)
-        frameLayout = findViewById(R.id.frame_layout)
 
         CLookButton.setOnClickListener {
             startActivity(Intent(this@MainActivity, FrontPage::class.java))
@@ -46,7 +44,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         DPbutton.setOnClickListener {
-            startActivity(Intent(this@MainActivity, DiningPhilosopher::class.java))
+            startActivity(Intent(this@MainActivity, DiningPhilosopher::class.java ))
         }
         FIFOButton.setOnClickListener {
             startActivity(Intent(this@MainActivity, FIFO::class.java))
@@ -65,5 +63,7 @@ class MainActivity : AppCompatActivity() {
                 else -> false
             }
         }
+
+
     }
 }

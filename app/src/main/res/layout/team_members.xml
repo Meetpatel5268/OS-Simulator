@@ -134,7 +134,7 @@
                 android:id="@+id/text_teammate_name4"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Dhruv Mardiya"
+                android:text="Dhruv Maradiya"
                 android:layout_marginTop="10dp"
                 android:textColor="@android:color/black"
                 android:textSize="18sp" />
@@ -161,7 +161,7 @@
                 android:id="@+id/text_teammate_name5"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Neel Gangatra"
+                android:text="Neel Ganatra"
                 android:layout_marginTop="10dp"
                 android:textColor="@android:color/black"
                 android:textSize="18sp" />
@@ -188,7 +188,7 @@
                 android:id="@+id/text_teammate_name6"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Lakshy Maheta"
+                android:text="Lakshy Mehta"
                 android:layout_marginTop="10dp"
                 android:textColor="@android:color/black"
                 android:textSize="18sp" />

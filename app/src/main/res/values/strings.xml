@@ -1,5 +1,14 @@
 <resources>
-    <string name="app_name">C-LookDiskAlgorithm</string>
+    <string name="app_name">OS Simulator</string>
     <string name="nav_home">Home</string>
     <string name="nav_team_members">Team</string>
+    <string name="nav_massage">Massage</string>
+    <string name="nav_call">Call</string>
+    <string name="nav_download">Download</string>
+    <string name="members_Container">Members</string>
+    <string name="nav_member1">Member1</string>
+    <string name="nav_member2">Member2</string>
+    <string name="nav_header_Name">Neet Patel</string>
+    <string name="navigation_drawer_open">Navigation Drawer Open</string>
+    <string name="navigation_drawer_closed">Navigation Drawer Closed</string>
 </resources>

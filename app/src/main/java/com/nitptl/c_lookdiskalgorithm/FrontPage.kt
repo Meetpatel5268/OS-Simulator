@@ -60,8 +60,7 @@ class FrontPage : AppCompatActivity() {
         ResultContainer = findViewById(R.id.ResultContainer)
 
         SubmitButton.setOnClickListener {
-
-
+            
             if(!Requests.text.toString().isEmpty() && !HeadPosition.text.toString().isEmpty() && HeadPosition.text.toString().isDigitsOnly()){
                 ResultContainer.visibility = View.VISIBLE
                 RequestsContainer.visibility = View.INVISIBLE
